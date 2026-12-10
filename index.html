@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#17365d">
+  <title>Privacy Policy | Tap Screen</title>
+  <style>
+    :root{color-scheme:light;--ink:#182230;--muted:#64748b;--brand:#17365d;--line:#e5eaf0;--paper:#fff;--bg:#f4f7fb}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    header{background:linear-gradient(135deg,#17365d,#285a88);color:#fff;padding:54px 20px 42px}
+    .wrap{max-width:860px;margin:0 auto}
+    header .eyebrow{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8;font-weight:700}
+    h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:10px 0}
+    header p{margin:8px 0 0;color:#e7eef7}
+    main{max-width:860px;margin:32px auto;padding:0 18px 48px}
+    article{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,5vw,42px);box-shadow:0 12px 32px rgba(20,40,70,.06)}
+    .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:16px;margin:22px 0 28px}
+    .meta span{display:block;color:var(--muted);font-size:.82rem}
+    .meta strong{font-size:.96rem;overflow-wrap:anywhere}
+    h2{font-size:1.22rem;color:var(--brand);margin:30px 0 8px;line-height:1.35}
+    h3{font-size:1rem;margin:18px 0 5px}
+    p{margin:8px 0 12px}
+    ul{padding-left:22px;margin:8px 0 16px}
+    li{margin:5px 0}
+    .notice{background:#f0f6ff;border-left:4px solid #3977b9;padding:14px 16px;border-radius:8px;margin:14px 0}
+    a{color:#1b5da8}
+    footer{text-align:center;color:var(--muted);font-size:.88rem;padding:0 18px 30px}
+    @media(max-width:520px){header{padding:38px 18px 30px}.meta{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">MD Engine</div>
+    <h1>Privacy Policy</h1>
+    <p>Tap Screen (Ketuk Layar)</p>
+  </div>
+</header>
+<main>
+<article>
+  <p><strong>Effective Date:</strong> December 10, 2026<br><strong>Last Updated:</strong> December 10, 2026</p>
+  <p>MD Engine (“we,” “our,” or “us”) respects your privacy. This Privacy Policy explains how the Tap Screen application handles information, device permissions, and data when you use the app.</p>
+  <div class="meta">
+    <div><span>Application name</span><strong>Tap Screen (Ketuk Layar)</strong></div>
+    <div><span>Package name</span><strong>com.arie.ketuklayar</strong></div>
+    <div><span>Developer</span><strong>MD Engine</strong></div>
+    <div><span>Platform</span><strong>Android</strong></div>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+  <p>Tap Screen is designed to help users operate Android devices without frequently using physical buttons such as the Power and Volume buttons. Based on the app’s described functionality, the app does not intentionally collect or transmit personally identifiable information to the developer.</p>
+  <ul>
+    <li>The app does not ask users to create an account.</li>
+    <li>The app does not intentionally collect names, phone numbers, email addresses, passwords, or login credentials.</li>
+    <li>The app does not use the Accessibility Service to read, collect, or transmit the content displayed on the screen.</li>
+    <li>The app does not intentionally collect personal files, photos, or documents.</li>
+  </ul>
+  <p>This description must be reviewed against the actual app code and every included SDK before publication. If any SDK or feature collects data, this section and the Google Play Data safety form must be updated.</p>
+
+  <h2>2. Accessibility Service API Usage</h2>
+  <p>Tap Screen uses Android’s AccessibilityService API only to provide user-initiated device-control shortcuts. The service is used for the following actions:</p>
+  <ul>
+    <li><strong>Lock Screen (GLOBAL_ACTION_LOCK_SCREEN):</strong> locks the device screen without pressing the physical Power button.</li>
+    <li><strong>Power Menu (GLOBAL_ACTION_POWER_DIALOG):</strong> opens the Android system power menu.</li>
+    <li><strong>Take Screenshot (GLOBAL_ACTION_TAKE_SCREENSHOT):</strong> invokes Android’s system screenshot action.</li>
+    <li><strong>System navigation:</strong> performs Home, Back, and Recent Apps actions when activated by the user.</li>
+  </ul>
+  <div class="notice"><strong>Accessibility privacy notice:</strong>
+    <ul>
+      <li>The app does not use Accessibility Service to read, monitor, or collect screen content.</li>
+      <li>The app does not collect passwords, messages, text input, or other personal information through the service.</li>
+      <li>The app does not record screen activity or transmit screen content to external servers.</li>
+      <li>The service is used only to perform the control actions described in this section, not for advertising or unrelated purposes.</li>
+    </ul>
+  </div>
+
+  <h2>3. Device Permissions and Features</h2>
+  <h3>Display over other apps (overlay permission)</h3>
+  <p>Used to display the floating assistive bubble over other apps so users can access shortcuts.</p>
+  <h3>Accessibility Service permission</h3>
+  <p>Used for screen locking, opening the system power menu, taking screenshots, and system navigation.</p>
+  <h3>Proximity sensor</h3>
+  <p>Used to detect nearby objects or hand movements for screen-on and screen-lock gestures. Sensor readings are processed locally and are not intentionally transmitted to the developer.</p>
+  <h3>Quick Settings Tile</h3>
+  <p>Allows users to add Lock Screen and Power Menu shortcuts to Android’s Quick Settings panel.</p>
+  <h3>Gallery access / custom icon selection</h3>
+  <p>Allows users to select an image from their device for local customization of the floating bubble. The selected image is used for this feature and is not intentionally uploaded by the app.</p>
+  <p>Permissions are used to provide the corresponding features. Users can manage or revoke permissions through Android settings; some features may stop working if a required permission is disabled.</p>
+
+  <h2>4. Screenshots and Screen Content</h2>
+  <p>When a user activates the screenshot shortcut, Tap Screen invokes the Android screenshot action through Accessibility Service. The screenshot is handled by Android and saved according to the device’s system behavior and settings. Tap Screen does not intentionally upload or transmit screenshot content.</p>
+
+  <h2>5. Data Storage and Security</h2>
+  <p>App preferences, such as floating bubble settings, selected icons, and customization options, may be stored locally on the device. Tap Screen does not require an account for its core functionality. We do not operate a developer-side account database for this purpose.</p>
+  <p>No software can guarantee absolute security. Users should keep their Android operating system and device security features up to date.</p>
+
+  <h2>6. Third-Party Services</h2>
+  <p>The app is described as having no intrusive advertisements. This policy does not assume that the app contains no third-party SDKs. If the released app includes analytics, crash reporting, advertising, or other third-party SDKs, their names, purposes, and data practices must be disclosed here and in the Google Play Data safety section as applicable.</p>
+
+  <h2>7. Children’s Privacy</h2>
+  <p>Tap Screen is not designed to knowingly collect personal information from children. The app does not intentionally request personal details to provide its core device-control features. If you believe personal information has been collected through the app, please contact the developer using the details below.</p>
+
+  <h2>8. User Controls and Permission Revocation</h2>
+  <p>Users can disable Accessibility Service, overlay access, and other app permissions through Android device settings. Disabling a permission may prevent the related feature from functioning. Users may uninstall the app at any time.</p>
+
+  <h2>9. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy to reflect changes to the app, its data practices, or applicable requirements. Updates will be published on the page where this policy is hosted, together with a revised “Last Updated” date. Please review this policy periodically.</p>
+
+  <h2>10. Contact Us</h2>
+  <p>For questions or concerns about this Privacy Policy or Tap Screen’s privacy practices, contact:</p>
+  <ul>
+    <li><strong>Developer:</strong> MD Engine</li>
+    <li><strong>Application:</strong> Tap Screen (Ketuk Layar)</li>
+    <li><strong>Package name:</strong> com.arie.ketuklayar</li>
+    <li><strong>Email:</strong> mdengine57@gmail.com</li>
+  </ul>
+  <p><em>© 2026 MD Engine. All rights reserved.</em></p>
+</article>
+</main>
+<footer>MD Engine · Tap Screen Privacy Policy</footer>
+</body>
+</html>
